@@ -6,17 +6,16 @@
 * B.S. in EE, <a href="https://www.yonsei.ac.kr/sc/index.do">Yonsei University</a>, 2016 - 2020
 
 ### Research Interests  
-* **Video Perception & Tracking:**<br>
-  Object- and pixel-level video understanding, including unsupervised, semi-supervised, and referring video object segmentation, with motion-aware, long-term spatio-temporal modeling.
+I work on video perception and generation, and how they can power embodied agents that see, imagine, and act.
 
-* **Generative Video & 3D:**<br>
-  Leveraging video diffusion priors for inpainting, outpainting, and cross-view (exo-to-ego) generation, and 3D Gaussian splatting from degraded inputs.
+* **Vision-Language-Action Models:**<br>
+  Large-scale VLA models that ground video and language understanding in robot perception, reasoning, and action.
 
-* **Vision-Language Perception:**<br>
-  Language-guided and open-vocabulary segmentation built on foundation models such as CLIP and SAM.
+* **Generative Video for Embodied Learning:**<br>
+  Video diffusion priors for inpainting, outpainting, and controllable generation, and cross-view (exo-to-ego) generation that turns human videos into robot-centric experience.
 
-* **Toward Embodied Perception:**<br>
-  Extending video perception and generation to robot perception and vision-language-action models.
+* **Spatio-Temporal Video Perception:**<br>
+  Object- and pixel-level video understanding, including unsupervised, semi-supervised, and referring video object segmentation, with motion-aware, long-term modeling.
 
 ### Collaborators
 I have been fortunate to work closely with many brilliant researchers, including:
