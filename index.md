@@ -149,7 +149,7 @@ _I’m always open to research collaborations and academic partnerships. Feel fr
   Minhyeok Lee, Dogyoon Lee, Jungho Lee, Suhwan Cho, Sangyoun Lee<br>
   Pattern Recognition (**PR**), 2026
 
-* **Generalizing CLIP Prompts for Zero-shot Anomaly Detection**<br>
+* **Generalizing CLIP Prompts for Zero-Shot Anomaly Detection**<br>
   Donghyeong Kim, Chaewon Park, Suhwan Cho, Hyeonjeong Lim, Minseok Kang, Jungho Lee, Sangyoun Lee<br>
   Pattern Recognition (**PR**), 2026
 
