@@ -33,6 +33,14 @@ _I’m always open to research collaborations and academic partnerships. Feel fr
 
 ### Conference Papers
 
+* **LEGO: A Lifting-Free Approach for Exocentric-to-Egocentric Video Generation** <a href="https://suhwan-cho.github.io/LEGO/">[Page]</a><br>
+  Suhwan Cho\*, Yonwoo Choi\*, Soongjin Kim\*, Jicheol Park, Taegyu Lim<br>
+  International Conference on Learning Representations (**ICLR**), 2027
+
+* **What is the Event and When does it Happen?**<br>
+  Inseok Jeon, Suhwan Cho, Seunghoon Lee, Jungho Lee, Sangyoun Lee<br>
+  International Conference on Learning Representations (**ICLR**), 2027
+
 * **Seen-to-Scene: Keep the Seen, Generate the Unseen for Video Outpainting**<br>
   Inseok Jeon, Minhyeok Lee, Seunghoon Lee, Minseok Kang, Suhwan Cho, Sangyoun Lee<br>
   IEEE/CVF Conference on Computer Vision and Pattern Recognition (**CVPR Findings**), 2026
@@ -166,10 +174,6 @@ _I’m always open to research collaborations and academic partnerships. Feel fr
 
 
 ### Preprints
-
-* **LEGO: A Lifting-Free Approach for Exocentric-to-Egocentric Video Generation** <a href="https://suhwan-cho.github.io/LEGO/">[Page]</a><br>
-  Suhwan Cho\*, Yonwoo Choi\*, Soongjin Kim\*, Jicheol Park, Taegyu Lim<br>
-  _Under Review_
 
 * **One-Shot Video Inpainting**<br>
   Sangjin Lee\*, Suhwan Cho\*, Sangyoun Lee<br>
